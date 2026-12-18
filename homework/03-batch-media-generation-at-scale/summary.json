@@ -1,0 +1,45 @@
+{
+  "accepted_illustrations": 0,
+  "actual_wall_min": 49.3672,
+  "completed_before_interruption": [
+    "k26",
+    "k27",
+    "k28",
+    "k29",
+    "k30"
+  ],
+  "completed_records": 50,
+  "generated_on_resume": [
+    "k31",
+    "k32",
+    "k33",
+    "k34",
+    "k35",
+    "k36",
+    "k37",
+    "k38",
+    "k39",
+    "k40",
+    "k41",
+    "k42",
+    "k43",
+    "k44",
+    "k45",
+    "k46",
+    "k47",
+    "k48",
+    "k49",
+    "k50"
+  ],
+  "job_ids": [
+    "aijob-e00q4tttzv7s81qkdg",
+    "aijob-e00yneys2tcndpwq50",
+    "aijob-e00qy01hz6qew46ma6"
+  ],
+  "outcome": "sample below minimum pass rate",
+  "peak_parallel_jobs": 1,
+  "records": 200,
+  "regenerated_count": 0,
+  "reviewed_illustrations": 1,
+  "total_cost_usd": 0.9071127
+}
